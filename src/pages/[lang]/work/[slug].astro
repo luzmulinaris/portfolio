@@ -64,6 +64,14 @@ const meta = [
         {d.title[lang]}
       </h1>
       <p class="mt-6 max-w-2xl text-xl text-ink-700">{d.summary[lang]}</p>
+      {d.interactive && (
+        <a
+          href={withBase(d.interactive.path)}
+          class="mt-6 inline-flex items-center rounded-full bg-ink px-5 py-3 text-cream hover:bg-ink-700"
+        >
+          {d.interactive.label[lang]}
+        </a>
+      )}
     </header>
 
     <!-- Cover -->

@@ -55,8 +55,8 @@ export const about = {
   hello: { en: 'Hi! :)', es: '¡Hola! :)' },
   bio: [
     {
-      en: 'I’m Luz, a graphic designer currently in my fourth year of the Graphic Design degree at Universidad Blas Pascal. I’m 22 and I live in Córdoba, Argentina.',
-      es: 'Me llamo Luz, actualmente estoy cursando el cuarto año de la Licenciatura en Diseño Gráfico en la Universidad Blas Pascal. Tengo 22 años y vivo en Córdoba Capital.',
+      en: 'I’m Luz and I have a bachelor’s degree in Graphic Design from Universidad Blas Pascal. I’m 23 and I live in the city of Córdoba, Argentina.',
+      es: 'Me llamo Luz, soy Licenciada en Diseño Gráfico de la Universidad Blas Pascal. Tengo 23 años y vivo en Córdoba Capital.',
     },
     {
       en: 'I’m an active, organized and responsible person. I like to keep growing and learning new things.',
