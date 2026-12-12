@@ -43,7 +43,7 @@ export interface CourseItem {
 
 export const contact: ContactInfo = {
   name: 'Luz Mulinaris',
-  email: 'mluzmulinaris@gmail.com',
+  email: 'hola@luzmulinaris.com',
   phone: '+54 351 515 9059',
   phoneHref: 'tel:+543515159059',
   location: { en: 'Córdoba, Argentina', es: 'Córdoba, Argentina' },
