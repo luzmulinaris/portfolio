@@ -1,0 +1,636 @@
+[
+  {
+    "code": "jb5hpx",
+    "agency": "Estudio Malaquita",
+    "role": "Diseñadora gráfica de marca y packaging",
+    "accent": "#2f5546",
+    "date": "Diciembre 2026",
+    "hero": {
+      "title": ["Del concepto", "al envase"],
+      "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Estudio Malaquita por qué me gustaría sumarme a diseñar marcas y packaging.",
+      "images": ["/projects/tambo-los-murina-etiqueta-verde.webp", "/projects/nacao choco.png", "/projects/tambo-los-murina-bolsa-de-papel.webp"]
+    },
+    "seen": {
+      "kicker": "Lo que vi en Malaquita",
+      "text": "En el packaging que desarrollaron para Almendrar, el envase hace dos trabajos a la vez: deja ver el producto y hace que la marca se distinga. Es el tipo de diseño que más me interesa: piezas pensadas para la mano de quien compra y para la góndola, no solo para la pantalla."
+    },
+    "who": {
+      "text": [
+        "Estudié la Licenciatura en Diseño Gráfico en la Universidad Blas Pascal y trabajo de forma freelance desde 2024. Mi recorrido empezó por lo editorial y el packaging, y hoy suma identidad visual, piezas impresas y comunicación digital.",
+        "Uno de mis encargos fue para un tambo: diseñé su marca y la etiqueta de sus quesos. Por eso puedo hablar del sector agroalimentario desde un trabajo real, con una etiqueta que tiene que leerse bien en tamaño chico, sobre el propio producto."
+      ],
+      "tools": ["Illustrator", "Photoshop", "InDesign", "Figma"]
+    },
+    "fit": {
+      "title": "Marcas que viven sobre el producto",
+      "intro": "Elegí dos trabajos que muestran cómo pienso una marca cuando tiene que funcionar en un envase, una etiqueta o una bolsa.",
+      "steps": [
+        {
+          "project": "estancia-logo",
+          "label": "Estancia Los Murinas · 2025 · Freelance",
+          "title": "Una marca para un tambo",
+          "body": "Diseñé el logo de Estancia Los Murinas y la etiqueta redonda para sus hormas de queso. El paisaje del campo inspiró el logo y las tramas, y busqué un carácter rural y confiable que se leyera bien en tamaño chico.",
+          "image": "/projects/tambo-los-murina-etiqueta-blanca.webp",
+          "imageAlt": "Etiqueta redonda de Estancia Los Murinas"
+        },
+        {
+          "project": "estancia-logo",
+          "label": "Estancia Los Murinas · Aplicaciones",
+          "title": "Un sistema que viaja",
+          "body": "El monograma y la trama geométrica pasan de la etiqueta a bolsas de papel y de tela, remeras, delantales y gorras. La marca se sigue reconociendo fuera del producto.",
+          "image": "/projects/tambo-los-murina-bolsa-de-tela.webp",
+          "imageAlt": "Bolsa de tela con el monograma de Estancia Los Murinas"
+        },
+        {
+          "project": "nacao",
+          "label": "Nacao · 2024 · Proyecto final universitario",
+          "title": "Una marca, muchas variedades",
+          "body": "Diseñé el logo, las ilustraciones y el sistema de packaging de una línea de chocolates naturales. Cada tableta se distingue por su porcentaje de cacao sin perder la unidad de la marca.",
+          "image": "/projects/nacao choco.png",
+          "imageAlt": "Tabletas de chocolate Nacao"
+        },
+        {
+          "project": "nacao",
+          "label": "Nacao · Frascos",
+          "title": "De la tableta al frasco",
+          "body": "El mismo sistema escala a los frascos y mantiene legibles las variedades y los porcentajes en la góndola. Ver los dos formatos juntos es la mejor forma de entender cómo pienso una línea de productos.",
+          "image": "/projects/nacao tarros.png",
+          "imageAlt": "Frascos de Nacao"
+        }
+      ]
+    },
+    "can": {
+      "title": "Qué podría hacer en Malaquita",
+      "items": [
+        "Desarrollar identidades y sus aplicaciones para pymes, en especial del sector agroalimentario.",
+        "Diagramar líneas de packaging que distingan variedades dentro de una misma marca.",
+        "Preparar originales para impresión, con perfiles de color y PDF/X.",
+        "Trabajar con Illustrator y Photoshop, las herramientas que mencionan en su búsqueda de diseño gráfico."
+      ]
+    },
+    "statement": "Desarrollé la identidad visual de Estancia Los Murinas, desde el concepto y el logotipo hasta las tramas y sus aplicaciones. También diseñé un sistema de packaging ilustrado para una línea de chocolates.",
+    "next": {
+      "title": "Hay más para ver",
+      "body": "Si les interesa el packaging, en el portfolio también está la baraja de cartas que diseñé con su caja contenedora. Acá abajo están los proyectos completos y el acceso a todo mi trabajo.",
+      "projects": ["estancia-logo", "nacao", "cartas"]
+    },
+    "email": {
+      "subject": "Diseñadora gráfica de marca y packaging · Luz Mulinaris",
+      "hook": "Vi el packaging que hicieron para Almendrar y armé una propuesta breve sobre cómo podría sumarme al estudio.",
+      "channel": "Bolsa de trabajo de Malaquita (formulario oficial): pegar el link en el campo de portfolio o en el mensaje."
+    }
+  },
+  {
+    "code": "rqfz8u",
+    "agency": "Digital Winds",
+    "role": "Diseñadora de contenidos digitales",
+    "accent": "#1f4a7a",
+    "date": "Diciembre 2026",
+    "hero": {
+      "title": ["Contenido", "que acompaña", "cada canal"],
+      "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Digital Winds por qué me gustaría sumarme como diseñadora de contenidos digitales.",
+      "images": ["/projects/aagos ig.png", "/projects/feed gato_2.png", "/projects/yoga.png"]
+    },
+    "seen": {
+      "kicker": "Lo que vi en Digital Winds",
+      "text": "En el Gran Fondo Argentina conectaron el patrocinio de Across con una estrategia de contenidos antes del evento y una cobertura en tiempo real. Me interesa ese tipo de trabajo: una idea que se sostiene durante semanas y en varios canales, no una pieza suelta."
+    },
+    "who": {
+      "text": [
+        "Estudié la Licenciatura en Diseño Gráfico en la Universidad Blas Pascal y trabajo de forma freelance desde 2024. Hoy diseño y gestiono las piezas para redes de FiAD, principalmente para Instagram y LinkedIn, y doy soporte a su sitio en WordPress.",
+        "También diseñé la comunicación digital de dos ediciones de las jornadas de AAGOS. Estoy acostumbrada a trabajar con calendarios, fechas de evento y públicos bien definidos."
+      ],
+      "tools": ["Illustrator", "Photoshop", "After Effects", "Figma", "WordPress"]
+    },
+    "fit": {
+      "title": "Una audiencia, varios canales",
+      "intro": "Elegí trabajos que muestran cómo jerarquizo un mensaje y lo adapto a cada formato.",
+      "steps": [
+        {
+          "label": "FiAD · 2025 a hoy · Freelance",
+          "title": "Un público profesional",
+          "body": "En FiAD, el Foro de Innovación para el Aprendizaje y el Desarrollo, diseño las piezas para redes, sobre todo para Instagram y LinkedIn, y doy soporte al sitio web. Cada serie le habla a un público profesional definido sin perder la identidad de la organización.",
+          "card": { "big": "FiAD", "chips": ["Instagram", "LinkedIn", "Web", "Mailing"] }
+        },
+        {
+          "project": "aagos-redes",
+          "label": "AAGOS · 2025 y 2026 · Freelance",
+          "title": "Una secuencia de placas",
+          "body": "Para promocionar las jornadas de AAGOS diseñé un sistema de placas con speakers, agenda y fechas clave. Todas comparten la misma línea visual y cada una prioriza un dato distinto.",
+          "image": "/projects/aagos ig.png",
+          "imageAlt": "Publicación de AAGOS en Instagram"
+        },
+        {
+          "project": "aagos-redes",
+          "label": "AAGOS · Sistema",
+          "title": "El mensaje primero",
+          "body": "La jerarquía cambia según la pieza: en una manda el nombre del speaker y en otra, la fecha. Esa decisión hace que una cuenta se lea de un vistazo mientras alguien scrollea.",
+          "image": "/projects/aagos2.png",
+          "imageAlt": "Placas de AAGOS para redes"
+        },
+        {
+          "project": "feed-el-gato",
+          "label": "El Gato y La Caja · 2024 · Proyecto final",
+          "title": "Pensar en la grilla",
+          "body": "Para la revista El Gato y La Caja diseñé un feed que traduce la voz editorial a redes, con una grilla pensada para crecer número a número.",
+          "image": "/projects/feed gato_2.png",
+          "imageAlt": "Feed de Instagram de El Gato y La Caja"
+        }
+      ]
+    },
+    "can": {
+      "title": "Qué podría hacer en Digital Winds",
+      "items": [
+        "Diseñar carruseles, placas y adaptaciones para cada red.",
+        "Preparar el material gráfico de campañas y eventos: antes, durante y después.",
+        "Animar piezas simples con After Effects para historias y reels.",
+        "Trabajar con el equipo que define los contenidos para convertir cada idea en una pieza clara."
+      ]
+    },
+    "statement": "Diseño y adapto contenidos para Instagram y LinkedIn en FiAD. También desarrollé las piezas digitales para la difusión de las jornadas 2025 y 2026 de AAGOS.",
+    "next": {
+      "title": "Sigan scrolleando",
+      "body": "En el portfolio van a encontrar más trabajo para redes, como las placas de Yoga en Síntesis, y también proyectos editoriales y de identidad.",
+      "projects": ["aagos-redes", "yoga-redes", "feed-el-gato"]
+    },
+    "email": {
+      "subject": "Diseñadora de contenidos digitales · Luz Mulinaris",
+      "hook": "Me interesó cómo trabajaron el Gran Fondo Argentina con Across y armé una propuesta breve sobre cómo podría sumarme al equipo.",
+      "channel": "Email o LinkedIn de la agencia (completar contacto)."
+    }
+  },
+  {
+    "code": "zk6eba",
+    "agency": "Brokers",
+    "role": "Diseñadora gráfica de comunicación institucional",
+    "accent": "#1c3a5e",
+    "date": "Diciembre 2026",
+    "hero": {
+      "title": ["Del mensaje", "a la pieza"],
+      "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Brokers por qué me gustaría sumarme como diseñadora de comunicación institucional.",
+      "images": ["/projects/Aagos.png", "/projects/mockup infografia.png", "/projects/aagos3.png"]
+    },
+    "seen": {
+      "kicker": "Lo que vi en Brokers",
+      "text": "En Muchachas trabajaron junto al PNUD en la producción, la creatividad y la redacción. Me interesa ese cruce: cuando estrategia, texto y diseño se piensan juntos, la comunicación institucional deja de ser un trámite y llega de verdad a la gente."
+    },
+    "who": {
+      "text": [
+        "Estudié la Licenciatura en Diseño Gráfico en la Universidad Blas Pascal y trabajo de forma freelance desde 2024. Lo que más disfruto es ordenar la información para que se entienda rápido: jerarquías, grillas y tipografía.",
+        "Diseñé la comunicación de dos ediciones de las jornadas de AAGOS, la Asociación Argentina de Gestión Operativa en Salud: placas para redes, brochure, credenciales y banners para un público profesional."
+      ],
+      "tools": ["Illustrator", "InDesign", "Photoshop", "Figma"]
+    },
+    "fit": {
+      "title": "Comunicación clara, en cualquier formato",
+      "intro": "Elegí trabajos que muestran cómo un mismo mensaje cambia de jerarquía cuando cambia el formato.",
+      "steps": [
+        {
+          "project": "aagos-credencial",
+          "label": "AAGOS · 2025 y 2026 · Freelance",
+          "title": "Un evento, muchos soportes",
+          "body": "Para las jornadas de AAGOS diseñé credenciales, un banner de pie y piezas de prensa. El sistema institucional del evento pasa de la pantalla al espacio físico sin perder coherencia.",
+          "image": "/projects/Aagos.png",
+          "imageAlt": "Banner de pie y credencial de AAGOS"
+        },
+        {
+          "project": "aagos-redes",
+          "label": "AAGOS · Placas",
+          "title": "La misma jornada, otro formato",
+          "body": "En redes, la misma información se ordena distinto: una placa tiene segundos para comunicar quién habla, cuándo y dónde. Al compararla con las piezas impresas se ve cómo cambia la jerarquía.",
+          "image": "/projects/aagos2.png",
+          "imageAlt": "Placas de AAGOS para redes"
+        },
+        {
+          "project": "mi-vida-entre-dos-panes-infografia",
+          "label": "Mi vida entre dos panes · 2026 · Proyecto universitario",
+          "title": "Del dato a la imagen",
+          "body": "Una lámina infográfica que convierte datos en una lectura clara, con diez métodos gráficos para comparar, ordenar y visualizar la información.",
+          "image": "/projects/mockup infografia.png",
+          "imageAlt": "Infografía Mi vida entre dos panes"
+        },
+        {
+          "project": "granma",
+          "label": "Granma · 2026 · Diseño de periódico",
+          "title": "Jerarquía en la página",
+          "body": "Diseñé la portada y las páginas interiores de un periódico, con un mapa ilustrado y una versión web en formato scrollytelling. Ordenar noticias es, en el fondo, el mismo trabajo que ordenar un mensaje institucional.",
+          "image": "/projects/granma-mockup.webp",
+          "imageAlt": "Portada y página interior del periódico Granma"
+        }
+      ]
+    },
+    "can": {
+      "title": "Qué podría hacer en Brokers",
+      "items": [
+        "Diseñar brochures, presentaciones, placas e infografías para campañas institucionales.",
+        "Trabajar junto a estrategia y redacción para convertir mensajes definidos en piezas claras.",
+        "Mantener la consistencia de una campaña entre piezas impresas y digitales.",
+        "Preparar los originales para imprenta."
+      ]
+    },
+    "statement": "Diseñé materiales impresos y digitales para dos ediciones de las jornadas de AAGOS, con piezas de difusión, brochures y aplicaciones para el evento. Me gusta ordenar la información para que llegue clara a quien la necesita.",
+    "next": {
+      "title": "Hay más para leer",
+      "body": "En el portfolio están estos proyectos completos y otros trabajos editoriales, como la revista El Gato y La Caja.",
+      "projects": ["aagos-credencial", "mi-vida-entre-dos-panes-infografia", "granma"]
+    },
+    "email": {
+      "subject": "Diseñadora gráfica de comunicación institucional · Luz Mulinaris",
+      "hook": "Vi el trabajo de Muchachas junto al PNUD y armé una propuesta breve sobre cómo podría sumarme al equipo.",
+      "channel": "Email o LinkedIn de la agencia (completar contacto)."
+    }
+  },
+  {
+    "code": "2v5rs8",
+    "agency": "Equis Company",
+    "role": "Diseñadora digital para cuentas",
+    "accent": "#3b2f6e",
+    "date": "Diciembre 2026",
+    "hero": {
+      "title": ["Una voz", "para cada", "cuenta"],
+      "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Equis Company por qué me gustaría sumarme como diseñadora digital para sus cuentas.",
+      "images": ["/projects/yoga.png", "/projects/aagos3.png", "/projects/feed gato 2.png"]
+    },
+    "seen": {
+      "kicker": "Lo que vi en Equis",
+      "text": "Equis combina creatividad, planificación y ejecución de marketing, y trabaja con cuentas de sectores muy distintos. Eso pide algo que me gusta mucho: cambiar de voz visual según el cliente sin perder el orden ni los tiempos."
+    },
+    "who": {
+      "text": [
+        "Estudié la Licenciatura en Diseño Gráfico en la Universidad Blas Pascal y trabajo de forma freelance desde 2024, con varios clientes al mismo tiempo.",
+        "Hoy diseño para FiAD, una organización de aprendizaje corporativo, y para AAGOS, una asociación del área de la salud. Antes diseñé las placas de los cursos de Yoga en Síntesis. Son tres sectores distintos, cada uno con su propia identidad."
+      ],
+      "tools": ["Illustrator", "Photoshop", "Figma", "After Effects", "WordPress"]
+    },
+    "fit": {
+      "title": "Tres cuentas, tres identidades",
+      "intro": "Elegí trabajos con objetivos distintos: invitar a ver una entrevista, difundir una jornada o presentar un curso.",
+      "steps": [
+        {
+          "label": "FiAD · 2025 a hoy · Aprendizaje corporativo",
+          "title": "Contenido para profesionales",
+          "body": "Diseño y gestiono las piezas de FiAD para Instagram y LinkedIn, con objetivos que cambian según la publicación: invitar a ver una entrevista, anunciar una actividad o reforzar la marca. También doy soporte al sitio en WordPress.",
+          "card": { "big": "FiAD", "chips": ["Instagram", "LinkedIn", "WordPress", "Mailing"] }
+        },
+        {
+          "project": "aagos-redes",
+          "label": "AAGOS · 2025 y 2026 · Salud",
+          "title": "Difundir una jornada",
+          "body": "Para AAGOS diseñé un sistema de placas para speakers, agenda y fechas clave, con un tono institucional y sereno. La misma línea se aplicó a dos ediciones del evento.",
+          "image": "/projects/aagos3.png",
+          "imageAlt": "Placas de AAGOS para redes"
+        },
+        {
+          "project": "yoga-redes",
+          "label": "Yoga en Síntesis · 2024 · Bienestar",
+          "title": "Presentar un curso",
+          "body": "Para @yogaensintesis diseñé placas en las que fechas, profesores y temas se leen de un vistazo. Otro sector y otro tono, con el mismo cuidado por la jerarquía.",
+          "image": "/projects/yoga.png",
+          "imageAlt": "Placas de Yoga en Síntesis para Instagram"
+        }
+      ]
+    },
+    "can": {
+      "title": "Qué podría hacer en Equis",
+      "items": [
+        "Producir piezas para los calendarios de contenido de distintos clientes.",
+        "Crear plantillas por cliente para ganar velocidad sin perder calidad.",
+        "Adaptar el formato y la jerarquía al objetivo de cada publicación.",
+        "Sumarme a un equipo de cuentas, contenidos o marketing digital."
+      ]
+    },
+    "statement": "Diseño piezas para redes y materiales de comunicación para organizaciones de aprendizaje corporativo y salud. Adapto la jerarquía y el formato a los objetivos de cada publicación.",
+    "next": {
+      "title": "Sigan mirando",
+      "body": "En el portfolio están estos proyectos completos y también trabajos de identidad visual y diseño editorial.",
+      "projects": ["aagos-redes", "yoga-redes", "aagos-credencial"]
+    },
+    "email": {
+      "subject": "Diseñadora digital para cuentas · Luz Mulinaris",
+      "hook": "Vi cómo trabajan con cuentas de distintos sectores y armé una propuesta breve sobre cómo podría sumarme al equipo.",
+      "channel": "Email o LinkedIn de la agencia (completar contacto)."
+    }
+  },
+  {
+    "code": "xvg76j",
+    "agency": "Irracional",
+    "role": "Diseñadora creativa junior",
+    "accent": "#a3265c",
+    "date": "Diciembre 2026",
+    "hero": {
+      "title": ["Primero", "la idea"],
+      "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Irracional por qué me gustaría sumarme como diseñadora creativa junior.",
+      "images": ["/projects/poster promocional mockup.png", "/projects/invitacion avant premiere mockup.png", "/projects/Free_Letter_Catalog_Mockup_02.png"]
+    },
+    "seen": {
+      "kicker": "Lo que vi en Irracional",
+      "text": "En No adoptemos al dengue, para el Gobierno de Córdoba, la campaña parte de una idea antes que de una pieza. Así me gusta trabajar: encontrar primero el concepto y después dejar que guíe cada afiche, cada invitación y cada posteo."
+    },
+    "who": {
+      "text": [
+        "Estudié la Licenciatura en Diseño Gráfico en la Universidad Blas Pascal y trabajo de forma freelance desde 2024.",
+        "En mis proyectos más personales, como la identidad de La Sustancia o la revista El Gato y La Caja, el punto de partida siempre fue un concepto. Desde ahí construyo un lenguaje visual que se reconozca en cualquier formato."
+      ],
+      "tools": ["Illustrator", "Photoshop", "InDesign", "After Effects"]
+    },
+    "fit": {
+      "title": "Ideas que se sostienen",
+      "intro": "Elegí dos proyectos que muestran cómo una idea se convierte en un sistema.",
+      "steps": [
+        {
+          "project": "la-sustancia",
+          "label": "La Sustancia · 2025 · Proyecto final universitario",
+          "title": "La dualidad como concepto",
+          "body": "Para la identidad visual de la película La Sustancia partí de la dualidad y construí un lenguaje visual reconocible: isologotipo, papelería, piezas promocionales y merchandising.",
+          "image": "/projects/poster promocional mockup.png",
+          "imageAlt": "Afiche promocional de La Sustancia"
+        },
+        {
+          "project": "la-sustancia",
+          "label": "La Sustancia · Afiches",
+          "title": "Un motivo, cuatro colores",
+          "body": "El motivo del afiche se mantiene en cuatro variantes cromáticas y sale a la calle en afiches de vía pública. La idea es la misma, pero cada versión tiene su propio carácter.",
+          "image": "/projects/afiches callejeros mockup.png",
+          "imageAlt": "Afiches de La Sustancia en la vía pública"
+        },
+        {
+          "project": "la-sustancia",
+          "label": "La Sustancia · Invitación",
+          "title": "La idea llega a la mano",
+          "body": "El mismo motivo reaparece en la invitación a la avant premiere. Una idea fuerte funciona igual en un afiche en la calle que en una pieza que alguien guarda.",
+          "image": "/projects/invitacion avant premiere mockup.png",
+          "imageAlt": "Invitación a la avant premiere de La Sustancia"
+        },
+        {
+          "project": "feed-el-gato",
+          "label": "El Gato y La Caja · 2024 · Proyecto final",
+          "title": "De la revista a las redes",
+          "body": "Diseñé el sistema editorial de la revista El Gato y La Caja y lo llevé a un feed de Instagram que traduce su voz a una grilla.",
+          "image": "/projects/feed gato 2.png",
+          "imageAlt": "Feed de Instagram de El Gato y La Caja"
+        }
+      ]
+    },
+    "can": {
+      "title": "Qué podría hacer en Irracional",
+      "items": [
+        "Explorar referencias y rutas visuales para cada idea de campaña.",
+        "Armar propuestas de gráfica principal junto a dirección de arte.",
+        "Adaptar la idea a piezas impresas y digitales, de la vía pública a las redes.",
+        "Sumar ilustración, tipografía y animación cuando la idea lo pida."
+      ]
+    },
+    "statement": "Desarrollo propuestas visuales a partir de conceptos y las aplico a distintos formatos. En La Sustancia trabajé la dualidad como eje de un sistema con afiches, invitaciones y papelería.",
+    "next": {
+      "title": "Hay más ideas",
+      "body": "En el portfolio están estos proyectos completos y otros trabajos de ilustración, como el libro ilustrado El Balde.",
+      "projects": ["la-sustancia", "el-gato-revista", "el-balde"]
+    },
+    "email": {
+      "subject": "Diseñadora creativa junior · Luz Mulinaris",
+      "hook": "Me gustó cómo trabajaron No adoptemos al dengue desde una idea y armé una propuesta breve sobre cómo podría sumarme al equipo.",
+      "channel": "Email o LinkedIn de la agencia (completar contacto)."
+    }
+  },
+  {
+    "code": "utdpqp",
+    "agency": "Onmarc",
+    "role": "Diseñadora de branding y campañas",
+    "accent": "#4a5636",
+    "date": "Diciembre 2026",
+    "hero": {
+      "title": ["De la marca", "a la calle"],
+      "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Onmarc por qué me gustaría sumarme como diseñadora de branding y campañas.",
+      "images": ["/projects/tambo-los-murina-gorra.webp", "/projects/afiches callejeros mockup.png", "/projects/tambo-los-murina-remera.webp"]
+    },
+    "seen": {
+      "kicker": "Lo que vi en Onmarc",
+      "text": "Para el desembarco de Ranco en Río Cuarto llevaron una propuesta de marca a anuncios de Meta y a la vía pública. Me interesa ese recorrido completo: que una marca se construya con criterio y después funcione en una pantalla, en un cartel y en la calle."
+    },
+    "who": {
+      "text": [
+        "Estudié la Licenciatura en Diseño Gráfico en la Universidad Blas Pascal y trabajo de forma freelance desde 2024.",
+        "Construí la identidad de Estancia Los Murinas a partir de los atributos de una marca real, y hoy aplico la identidad existente de FiAD en sus redes. Conozco los dos lados del trabajo: crear una marca y aplicarla con disciplina."
+      ],
+      "tools": ["Illustrator", "Photoshop", "InDesign", "Figma"]
+    },
+    "fit": {
+      "title": "Crear una marca y hacerla circular",
+      "intro": "Elegí trabajos que muestran cómo construyo una identidad y cómo la aplico en distintos canales.",
+      "steps": [
+        {
+          "project": "estancia-logo",
+          "label": "Estancia Los Murinas · 2025 · Freelance",
+          "title": "Del concepto al logo",
+          "body": "Diseñé el logo y la etiqueta para las hormas de queso del tambo. Partí del paisaje del campo y busqué un carácter rural y confiable que se leyera bien incluso en tamaño chico.",
+          "image": "/projects/tambo-los-murina-etiqueta-verde.webp",
+          "imageAlt": "Etiqueta verde de Estancia Los Murinas"
+        },
+        {
+          "project": "estancia-logo",
+          "label": "Estancia Los Murinas · Aplicaciones",
+          "title": "Criterios para aplicar la marca",
+          "body": "El monograma y la trama geométrica se extienden a bolsas, remeras, delantales y gorras. Todas las aplicaciones siguen las mismas reglas, y por eso la marca se reconoce en cada una.",
+          "image": "/projects/tambo-los-murina-gorra.webp",
+          "imageAlt": "Gorra con el monograma de Estancia Los Murinas"
+        },
+        {
+          "label": "FiAD · 2025 a hoy · Freelance",
+          "title": "Una identidad que ya existe",
+          "body": "En FiAD trabajo con una identidad definida y la aplico a un conjunto de piezas para Instagram y LinkedIn. El desafío es que todas se vean de la misma familia sin repetirse.",
+          "card": { "big": "FiAD", "chips": ["Instagram", "LinkedIn", "Brochure", "Papelería"] }
+        },
+        {
+          "project": "la-sustancia",
+          "label": "La Sustancia · 2025 · Proyecto final",
+          "title": "Pensar en la vía pública",
+          "body": "En la identidad de La Sustancia diseñé afiches de vía pública en cuatro variantes de color. Es un ejercicio cercano al de una campaña: una idea que tiene que leerse rápido, en la calle.",
+          "image": "/projects/afiches callejeros mockup.png",
+          "imageAlt": "Afiches de La Sustancia en la vía pública"
+        }
+      ]
+    },
+    "can": {
+      "title": "Qué podría hacer en Onmarc",
+      "items": [
+        "Construir elementos de identidad: logos, tramas, paletas y tipografía.",
+        "Definir criterios para que cada marca se aplique de forma consistente.",
+        "Diseñar piezas para redes, anuncios y soportes impresos a partir del concepto de campaña.",
+        "Adaptar una campaña a formatos de vía pública."
+      ]
+    },
+    "statement": "Desarrollé un sistema de identidad visual para Estancia Los Murinas y diseño piezas para distintos canales en FiAD. Trabajo desde el concepto de marca hasta su aplicación gráfica.",
+    "next": {
+      "title": "Sigan recorriendo",
+      "body": "En el portfolio están estos proyectos completos y otras identidades, como la de la red de Museos de Córdoba.",
+      "projects": ["estancia-logo", "la-sustancia", "museos-cordoba"]
+    },
+    "email": {
+      "subject": "Diseñadora de branding y campañas · Luz Mulinaris",
+      "hook": "Vi cómo llevaron la marca de Ranco a Meta y a la vía pública en Río Cuarto y armé una propuesta breve sobre cómo podría sumarme al equipo.",
+      "channel": "Email o LinkedIn de la agencia (completar contacto)."
+    }
+  },
+  {
+    "code": "wzqrzd",
+    "agency": "Siete Hábitos",
+    "role": "Diseñadora gráfica de campañas y eventos",
+    "accent": "#7a3416",
+    "date": "Diciembre 2026",
+    "hero": {
+      "title": ["Un evento", "tiene muchos", "soportes"],
+      "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Siete Hábitos por qué me gustaría sumarme como diseñadora gráfica de campañas y eventos.",
+      "images": ["/projects/banner.png", "/projects/credencial.png", "/projects/invitacion avant premiere mockup.png"]
+    },
+    "seen": {
+      "kicker": "Lo que vi en Siete Hábitos",
+      "text": "Desarrollan campañas ATL y BTL, y su equipo suma producción y planificación de eventos. Eso significa que el diseño no termina en la pantalla: tiene que llegar a la imprenta, al lugar y a las manos de la gente. Es la parte del trabajo que más disfruto."
+    },
+    "who": {
+      "text": [
+        "Estudié la Licenciatura en Diseño Gráfico en la Universidad Blas Pascal y trabajo de forma freelance desde 2024.",
+        "Diseñé las piezas de dos ediciones de las jornadas de AAGOS para cada momento de contacto con el mismo público: la convocatoria en redes, el brochure, el banner de pie y las credenciales. También tengo experiencia preparando originales para impresión."
+      ],
+      "tools": ["Illustrator", "InDesign", "Photoshop", "After Effects"]
+    },
+    "fit": {
+      "title": "Del posteo a la credencial",
+      "intro": "Elegí trabajos que muestran una línea gráfica aplicada a todos los soportes de un evento.",
+      "steps": [
+        {
+          "project": "aagos-redes",
+          "label": "AAGOS · 2025 y 2026 · Freelance",
+          "title": "La convocatoria",
+          "body": "Todo empieza en redes: un sistema de placas con speakers, agenda y fechas clave para convocar a un público profesional.",
+          "image": "/projects/aagos ig.png",
+          "imageAlt": "Publicación de AAGOS en Instagram"
+        },
+        {
+          "project": "aagos-credencial",
+          "label": "AAGOS · Credenciales",
+          "title": "El día del evento",
+          "body": "Las credenciales colgantes llevan el mismo sistema al lugar. Tienen que leerse a distancia y quedar bien impresas.",
+          "image": "/projects/credencial.png",
+          "imageAlt": "Credencial de AAGOS"
+        },
+        {
+          "project": "aagos-credencial",
+          "label": "AAGOS · Banner de pie",
+          "title": "Gran formato",
+          "body": "El banner de pie extiende la identidad del evento al espacio físico. Del posteo al gran formato, la línea gráfica es la misma.",
+          "image": "/projects/banner.png",
+          "imageAlt": "Banner de pie de AAGOS"
+        },
+        {
+          "project": "la-sustancia",
+          "label": "La Sustancia · 2025 · Proyecto final",
+          "title": "Otra línea gráfica",
+          "body": "Un registro diferente: el afiche y la invitación a la avant premiere de La Sustancia, una identidad pensada para un lanzamiento.",
+          "image": "/projects/invitacion avant premiere mockup.png",
+          "imageAlt": "Invitación a la avant premiere de La Sustancia"
+        }
+      ]
+    },
+    "can": {
+      "title": "Qué podría hacer en Siete Hábitos",
+      "items": [
+        "Adaptar una campaña a formatos digitales, gráficas de evento y señalización.",
+        "Diseñar material impreso: credenciales, banners, brochures e invitaciones.",
+        "Preparar originales y coordinar las entregas gráficas con producción.",
+        "Animar piezas para pantallas y redes cuando la campaña lo necesite."
+      ]
+    },
+    "statement": "Diseñé credenciales, banners, brochures y publicaciones para dos ediciones de una jornada profesional. Tengo experiencia preparando originales para impresión y adaptando una línea gráfica a distintos soportes.",
+    "next": {
+      "title": "Hay más para ver",
+      "body": "En el portfolio están estos proyectos completos, con todas las piezas de cada evento.",
+      "projects": ["aagos-credencial", "aagos-redes", "la-sustancia"]
+    },
+    "email": {
+      "subject": "Diseñadora gráfica de campañas y eventos · Luz Mulinaris",
+      "hook": "Me interesa cómo combinan campañas ATL y BTL con producción de eventos, y armé una propuesta breve sobre cómo podría sumarme al equipo.",
+      "channel": "Email o LinkedIn de la agencia (completar contacto)."
+    }
+  },
+  {
+    "code": "h4cq9e",
+    "agency": "HelloBrand",
+    "role": "Diseñadora gráfica de marca y campañas",
+    "accent": "#24585a",
+    "date": "Diciembre 2026",
+    "hero": {
+      "title": ["Sistemas", "que se", "recuerdan"],
+      "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de HelloBrand por qué me gustaría sumarme como diseñadora gráfica de marca y campañas.",
+      "images": ["/projects/carpeta a4 mockup.png", "/projects/Aagos.png", "/projects/postal rosa mockup.png"]
+    },
+    "seen": {
+      "kicker": "Lo que vi en HelloBrand",
+      "text": "Combinan identidad, campañas y experiencias de marca, y acompañaron la comunicación de TEDxCórdoba en su primera edición y en su aniversario. Me atrae ese tipo de relación: una marca que se construye y después se sostiene en el tiempo, edición tras edición."
+    },
+    "who": {
+      "text": [
+        "Estudié la Licenciatura en Diseño Gráfico en la Universidad Blas Pascal y trabajo de forma freelance desde 2024.",
+        "Me interesan los sistemas visuales completos: crear el concepto y llevarlo a piezas digitales e impresas. Lo hice en proyectos de identidad como La Sustancia y Estancia Los Murinas, y en la comunicación de dos ediciones de las jornadas de AAGOS."
+      ],
+      "tools": ["Illustrator", "Photoshop", "InDesign", "Figma"]
+    },
+    "fit": {
+      "title": "Concepto, sistema y evento",
+      "intro": "Elegí trabajos que muestran cómo construyo un concepto reconocible y cómo lo aplico a un evento real.",
+      "steps": [
+        {
+          "project": "la-sustancia",
+          "label": "La Sustancia · 2025 · Proyecto final universitario",
+          "title": "Un concepto reconocible",
+          "body": "La identidad visual para la película La Sustancia parte de la dualidad. El sistema incluye isologotipo, papelería, piezas promocionales, vía pública, merchandising y placas para Instagram.",
+          "image": "/projects/carpeta a4 mockup.png",
+          "imageAlt": "Carpeta A4 de La Sustancia"
+        },
+        {
+          "project": "la-sustancia",
+          "label": "La Sustancia · Piezas",
+          "title": "Un sistema con variantes",
+          "body": "Las postales y los afiches usan cuatro variantes de color. Cada pieza es distinta, pero todas pertenecen a la misma marca.",
+          "image": "/projects/postal rosa mockup.png",
+          "imageAlt": "Postal rosa de La Sustancia"
+        },
+        {
+          "project": "aagos-credencial",
+          "label": "AAGOS · 2025 y 2026 · Freelance",
+          "title": "Un evento real",
+          "body": "Para las jornadas de AAGOS diseñé la comunicación de dos ediciones: placas para redes, brochure, credenciales y banner de pie. La identidad se sostiene de una edición a la otra.",
+          "image": "/projects/Aagos.png",
+          "imageAlt": "Banner de pie y credencial de AAGOS"
+        },
+        {
+          "project": "estancia-logo",
+          "label": "Estancia Los Murinas · 2025 · Freelance",
+          "title": "Identidad para un cliente",
+          "body": "Un encargo de identidad completo para un tambo: logo, etiqueta, tramas y aplicaciones en bolsas e indumentaria.",
+          "image": "/projects/tambo-los-murina-bolsa-de-papel.webp",
+          "imageAlt": "Bolsa de papel de Estancia Los Murinas"
+        }
+      ]
+    },
+    "can": {
+      "title": "Qué podría hacer en HelloBrand",
+      "items": [
+        "Participar en el desarrollo de sistemas visuales para marcas.",
+        "Llevar los recursos de una identidad a piezas de campaña.",
+        "Diseñar la comunicación de eventos, en digital y en impreso.",
+        "Cuidar que cada marca siga siendo reconocible con el tiempo."
+      ]
+    },
+    "statement": "Desarrollo sistemas visuales con aplicaciones en piezas digitales e impresas. Mi experiencia incluye la identidad de Estancia Los Murinas y los materiales de comunicación para dos jornadas de AAGOS.",
+    "next": {
+      "title": "Sigan mirando",
+      "body": "En el portfolio están estos proyectos completos y otras identidades, como la de la red de Museos de Córdoba.",
+      "projects": ["la-sustancia", "aagos-credencial", "estancia-logo"]
+    },
+    "email": {
+      "subject": "Diseñadora gráfica de marca y campañas · Luz Mulinaris",
+      "hook": "Vi el trabajo que hicieron con TEDxCórdoba y armé una propuesta breve sobre cómo podría sumarme al equipo.",
+      "channel": "Email o LinkedIn de la agencia (completar contacto)."
+    }
+  }
+]

@@ -30,10 +30,9 @@ export default defineConfig({
     react(),
     mdx(),
     sitemap({
-      // The root / page is a noindex redirect to /es/.
-      // Exclude it so Search Console doesn't flag "Submitted URL marked
-      // 'noindex'" and so the home cluster doesn't emit duplicate hreflang=en.
-      filter: (page) => page !== `${SITE}/`,
+      // Only the public, localized pages: this leaves out the root / (a
+      // noindex redirect to /es/) and the private /<code>/ proposal pages.
+      filter: (page) => /^\/(es|en)\//.test(new URL(page).pathname),
       i18n: {
         defaultLocale: 'es',
         locales: { es: 'es', en: 'en' },
