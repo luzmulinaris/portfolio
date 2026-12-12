@@ -3,7 +3,7 @@
 Bilingual (EN/ES) graphic-design portfolio for **Luz Mulinaris**, built with Astro,
 React (islands), Tailwind CSS v4 and TypeScript, deployed to GitHub Pages.
 
-🔗 **Live:** https://luzmulinaris.github.io/portfolio/
+🔗 **Live:** https://luzmulinaris.com/
 
 ## Stack
 
@@ -31,13 +31,13 @@ All tokens live in [`src/styles/global.css`](src/styles/global.css) under Tailwi
 
 ```bash
 npm install          # install dependencies
-npm run dev          # dev server → http://localhost:4321/portfolio/
+npm run dev          # dev server → http://localhost:4321/
 npm run build        # astro check + astro build → ./dist
 npm run build:fast   # astro build only (no type-check)
 npm run preview      # serve ./dist locally
 ```
 
-> Local URLs are under the base path: open **`/portfolio/`** (with the trailing slash) — it redirects to `/portfolio/en/`.
+> Open **`/`** — it redirects to the Spanish home, `/es/`.
 
 ## Project structure
 
@@ -54,7 +54,7 @@ src/
 ├─ i18n/                # ui strings + helpers (localePath, alternatePath…)
 ├─ layouts/BaseLayout.astro
 ├─ pages/
-│  ├─ index.astro       # → /portfolio/en/
+│  ├─ index.astro       # → /es/
 │  ├─ 404.astro
 │  └─ [lang]/           # index, about, work/[slug], blog/[slug]
 ├─ styles/global.css
@@ -79,5 +79,6 @@ public/
 2. In the repo: **Settings → Pages → Build and deployment → Source = GitHub Actions**.
 3. The workflow in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) builds and deploys automatically.
 
-`site` and `base` are configured in [`astro.config.mjs`](astro.config.mjs)
-(`https://luzmulinaris.github.io` + `/portfolio`). If the repo is renamed, update `base`.
+The site is served at the root of the custom domain **luzmulinaris.com** (set in
+**Settings → Pages → Custom domain**), so [`astro.config.mjs`](astro.config.mjs) uses
+`site: 'https://luzmulinaris.com'` and `base: '/'`. Spanish (`/es/`) is the default locale.

@@ -31,7 +31,7 @@ const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 /**
  * Build a localized, base-prefixed, trailing-slash path.
- * localePath('es', 'work/el-balde') -> "/portfolio/es/work/el-balde/"
+ * localePath('es', 'work/el-balde') -> "/es/work/el-balde/"
  */
 export function localePath(lang: Lang, path = ''): string {
   const clean = path.replace(/^\/+|\/+$/g, '');
