@@ -22,34 +22,35 @@ role:
   en: Identity · Stationery · Posters · Merch · Social
   es: Identidad · Papelería · Afiches · Merch · Redes
 year: "2025"
-cover: /projects/invitacion avant premiere mockup.png
+cover: /projects/la-sustancia-invitacion-frente.svg
 coverAlt:
-  en: Pink and yellow identity pieces for La Sustancia
-  es: Piezas de identidad en rosa y amarillo de La Sustancia
+  en: Front of the invitation to the La Sustancia premiere
+  es: Frente de la invitación a la avant premiere de La Sustancia
 gallery:
-  - /projects/afiches callejeros mockup.png
-  - /projects/poster promocional mockup.png
+  - /projects/la-sustancia-invitacion-dorso.svg
+  - /projects/la-sustancia-afiches.svg
+  - /projects/la-sustancia-poster.svg
   - /projects/brochure mockup.png
   - /projects/brocjure mockup.png
-  - /projects/carpeta a4 mockup.png
-  - /projects/sobre a4 y papel carta mockup.png
-  - /projects/sobre ingles mockup.png
-  - /projects/tarjeta personal mockup.png
+  - /projects/la-sustancia-carpeta-a4.svg
+  - /projects/la-sustancia-sobre-a4-papel-carta.svg
+  - /projects/la-sustancia-sobre-ingles.svg
+  - /projects/la-sustancia-tarjeta-personal.svg
   - /projects/postal rosa mockup.png
   - /projects/postal amarilla mockup.png
   - /projects/postal celeste mockup.png
   - /projects/postal verde mockup.png
-  - /projects/mockup cd y dvd.png
+  - /projects/la-sustancia-dvd.svg
   - /projects/mockup akcohol en gel.png
   - /projects/mockup sextuple amarillo.png
   - /projects/mockup sextuple celeste.png
   - /projects/mockup sextuple rosa.png
   - /projects/mockup sextuple verde.png
-  - /projects/estammpilla amarrila mockup.png
-  - /projects/estampilla celeste mockup.png
-  - /projects/estampilla rosa mockup.png
-  - /projects/estampilla verde mockup.png
-  - /projects/usb mockip.png
+  - /projects/la-sustancia-estampilla-amarilla.svg
+  - /projects/la-sustancia-estampilla-celeste.svg
+  - /projects/la-sustancia-estampilla-rosa.svg
+  - /projects/la-sustancia-estampilla-verde.svg
+  - /projects/la-sustancia-usb.svg
 tags: [Identity, Film, Poster, Merch]
 tools: [Illustrator, Photoshop, InDesign]
 accent: "#ee65a0"

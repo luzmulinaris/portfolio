@@ -39,7 +39,7 @@ const whatsapp = `https://wa.me/${contact.phoneHref.replace(/\D/g, '')}`;
   description={`${p.role}: por qué Luz Mulinaris, diseñadora gráfica de Córdoba, quiere sumarse a ${p.agency}.`}
   ogImage={p.hero.images[0]}
 >
-  <div class="proposal" style={`--accent: ${p.accent}`}>
+  <div class:list={['proposal', p.code === 'jb5hpx' && 'proposal-malaquita']} style={`--accent: ${p.accent}`}>
     <!-- Reading progress -->
     <div class="fixed inset-x-0 top-0 z-50 h-1" aria-hidden="true">
       <div data-progress class="progress h-full bg-pink"></div>
@@ -178,7 +178,11 @@ const whatsapp = `https://wa.me/${contact.phoneHref.replace(/\D/g, '')}`;
                   {
                     p.fit.steps.map((s, i) => (
                       <div data-frame class={`frame${i === 0 ? ' is-active' : ''}`}>
-                        {s.image ? (
+                        {s.images?.length ? (
+                          <div class:list={['frame-gallery', s.imageLayout === 'stack' && 'frame-gallery-spreads']}>
+                            {s.images.map(({ src, alt }) => <img src={img(src)} alt={alt} loading="lazy" decoding="async" />)}
+                          </div>
+                        ) : s.image ? (
                           <img src={img(s.image)} alt={s.imageAlt ?? s.title} loading="lazy" decoding="async" />
                         ) : (
                           s.card && (
@@ -214,9 +218,16 @@ const whatsapp = `https://wa.me/${contact.phoneHref.replace(/\D/g, '')}`;
               {
                 p.fit.steps.map((s, i) => (
                   <li data-step={i} class={`step flex flex-col justify-center py-10 lg:min-h-[76svh]${i === 0 ? ' is-active' : ''}`}>
-                    <div class="stage stage-inline relative mb-8 aspect-[4/3] overflow-hidden rounded-sm lg:hidden">
+                    <div class:list={[
+                      'stage stage-inline relative mb-8 overflow-hidden rounded-sm lg:hidden',
+                      s.images?.length ? 'stage-inline-gallery' : 'aspect-[4/3]',
+                    ]}>
                       <div class="frame is-active">
-                        {s.image ? (
+                        {s.images?.length ? (
+                          <div class:list={['frame-gallery', s.imageLayout === 'stack' && 'frame-gallery-spreads']}>
+                            {s.images.map(({ src, alt }) => <img src={img(src)} alt={alt} loading="lazy" decoding="async" />)}
+                          </div>
+                        ) : s.image ? (
                           <img src={img(s.image)} alt={s.imageAlt ?? s.title} loading="lazy" decoding="async" />
                         ) : (
                           s.card && (
@@ -306,13 +317,18 @@ const whatsapp = `https://wa.me/${contact.phoneHref.replace(/\D/g, '')}`;
               nextProjects.map((e, i) => (
                 <li data-reveal style={`--reveal-delay: ${i * 90}ms`}>
                   <a href={workUrl(e.id)} class="next-card group block">
-                    <div class="aspect-[4/3] overflow-hidden rounded-sm bg-cream/10">
+                    <div class="aspect-[4/3] overflow-hidden rounded-sm bg-neutral-200">
                       <img
                         src={img(e.data.cover)}
                         alt={e.data.coverAlt?.es ?? e.data.title.es}
                         loading="lazy"
                         decoding="async"
-                        class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                        class:list={[
+                          'h-full w-full transition-transform duration-700 group-hover:scale-[1.04]',
+                          e.id === 'la-sustancia'
+                            ? 'object-contain p-[12%]'
+                            : ['granma', 'el-gato-revista'].includes(e.id) ? 'object-contain' : 'object-cover',
+                        ]}
                       />
                     </div>
                     <p class="eyebrow mt-4 text-cream/60">{e.data.type.es} · {e.data.year}</p>
@@ -470,6 +486,19 @@ const whatsapp = `https://wa.me/${contact.phoneHref.replace(/\D/g, '')}`;
     height: 100%;
     object-fit: cover;
   }
+  .collage-item:has(img[src*="/la-sustancia-"], img[src$="/el-gato-revista-portada.svg"]) {
+    box-shadow: none;
+  }
+  .collage-item img[src*="/la-sustancia-"],
+  .collage-item img[src$="/el-gato-revista-portada.svg"] {
+    object-fit: contain;
+  }
+  .collage-item:has(img[src$="/la-sustancia-invitacion-frente.svg"], img[src$="/el-gato-revista-portada.svg"]) {
+    background: var(--color-neutral-200);
+  }
+  .collage-item img[src$="/la-sustancia-invitacion-frente.svg"] {
+    padding: 12%;
+  }
   .collage-0 {
     inset: 8% 10% 12% 8%;
     background: var(--accent);
@@ -490,6 +519,23 @@ const whatsapp = `https://wa.me/${contact.phoneHref.replace(/\D/g, '')}`;
     aspect-ratio: 4 / 3;
     rotate: -3deg;
     animation-delay: 0.55s;
+  }
+
+  .proposal-malaquita .collage-item {
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .proposal-malaquita .collage-item img {
+    object-fit: contain;
+    filter: drop-shadow(0 12px 16px rgb(22 19 16 / 0.22));
+  }
+  .proposal-malaquita .collage-1 {
+    width: 46%;
+  }
+  .proposal-malaquita .collage-2 {
+    width: 51%;
+    aspect-ratio: 3 / 4;
   }
 
   .cue-line {
@@ -559,8 +605,49 @@ const whatsapp = `https://wa.me/${contact.phoneHref.replace(/\D/g, '')}`;
     border-radius: 2px;
     box-shadow: 0 30px 60px -28px rgb(0 0 0 / 0.55);
   }
+  .proposal-malaquita .frame img,
+  .frame img[src$="/hellobrand-bolsa-de-papel.webp"],
+  .frame > img[src*="/la-sustancia-"] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: clamp(1rem, 3vw, 2.5rem);
+    box-shadow: none;
+    filter: drop-shadow(0 12px 16px rgb(0 0 0 / 0.25));
+  }
   .stage-inline .frame {
     position: absolute;
+  }
+  .stage-inline-gallery .frame {
+    position: relative;
+  }
+  .frame-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(0.5rem, 1.25vw, 1rem);
+    align-items: center;
+    width: 100%;
+  }
+  .frame-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-shadow: none;
+  }
+  .frame-gallery:has(> img:nth-child(3):last-child) img:last-child {
+    grid-column: 1 / -1;
+  }
+  @media (min-width: 1024px) {
+    .frame-gallery:has(> img:nth-child(4)) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .frame-gallery img {
+      max-height: 30svh;
+    }
+  }
+  .frame-gallery.frame-gallery-spreads {
+    grid-template-columns: minmax(0, 1fr);
   }
   .step {
     transition: opacity 0.5s ease;

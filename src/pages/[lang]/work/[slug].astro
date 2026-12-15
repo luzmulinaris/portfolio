@@ -76,7 +76,11 @@ const meta = [
 
     <!-- Cover -->
     <div class="container-edge mt-12">
-      <div class="overflow-hidden rounded-2xl bg-cream-200">
+      <div class:list={[
+        'overflow-hidden rounded-2xl bg-neutral-200',
+        project.id === 'la-sustancia' && 'p-[12%]',
+        project.id === 'granma' && 'mx-auto max-w-3xl',
+      ]}>
         <img
           src={withBase(d.cover)}
           alt={d.coverAlt?.[lang] ?? d.title[lang]}
@@ -147,19 +151,33 @@ const meta = [
     {
       d.gallery.length > 0 && (
         <div class="container-edge mt-8 grid grid-cols-1 gap-6 pb-8 sm:grid-cols-2">
-          {d.gallery.map((src, i) => (
-            <figure class={`overflow-hidden rounded-xl bg-cream-200 ${d.gallery.length % 2 === 1 && i === 0 ? 'sm:col-span-2' : ''}`} data-reveal>
-              <img
-                src={withBase(src)}
-                alt={`${d.title[lang]} — ${i + 1}`}
-                width="1600"
-                height="1067"
-                loading="lazy"
-                decoding="async"
-                class={`block w-full ${isInfographicProject && i === 0 ? 'h-full object-cover object-center' : 'h-auto object-contain'}`}
-              />
-            </figure>
-          ))}
+          {d.gallery.map((src, i) => {
+            const enlarged = src === '/projects/fiad-historia-instagram.webp'
+              || src === '/projects/aagos-2026-3.svg';
+            return (
+              <figure class:list={[
+                'overflow-hidden rounded-xl bg-cream-200',
+                d.gallery.length % 2 === 1 && i === 0 && 'sm:col-span-2',
+                project.id === 'granma' && 'sm:col-span-2',
+                src === '/projects/granma-nepal.webp' && 'mx-auto w-full max-w-3xl',
+                enlarged && 'flex items-center justify-center',
+              ]} data-reveal>
+                <img
+                  src={withBase(src)}
+                  alt={`${d.title[lang]} — ${i + 1}`}
+                  width="1600"
+                  height="1067"
+                  loading="lazy"
+                  decoding="async"
+                  class:list={[
+                    'block',
+                    enlarged ? 'w-[112%] max-w-none shrink-0' : 'w-full',
+                    isInfographicProject && i === 0 ? 'h-full object-cover object-center' : 'h-auto object-contain',
+                  ]}
+                />
+              </figure>
+            );
+          })}
         </div>
       )
     }

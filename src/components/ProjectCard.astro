@@ -27,7 +27,10 @@ const alt = d.coverAlt?.[lang] ?? d.title[lang];
   style={`--accent: ${d.accent ?? 'var(--color-pink)'}`}
 >
   <figure
-    class={`relative overflow-hidden rounded-xl bg-cream-200 ${feature ? 'aspect-[16/11]' : 'aspect-[4/3]'}`}
+    class:list={[
+      'relative overflow-hidden rounded-xl bg-neutral-200',
+      feature ? 'aspect-[16/11]' : 'aspect-[4/3]',
+    ]}
   >
     <img
       src={withBase(d.cover)}
@@ -36,7 +39,12 @@ const alt = d.coverAlt?.[lang] ?? d.title[lang];
       height="1067"
       loading="lazy"
       decoding="async"
-      class="h-full w-full object-cover transition-transform duration-[800ms] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.04]"
+      class:list={[
+        'h-full w-full transition-transform duration-[800ms] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-[1.04]',
+        project.id === 'la-sustancia'
+          ? 'object-contain p-[12%]'
+          : ['granma', 'el-gato-revista'].includes(project.id) ? 'object-contain' : 'object-cover',
+      ]}
     />
     <span
       class="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 transition-transform duration-500 ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-x-100"

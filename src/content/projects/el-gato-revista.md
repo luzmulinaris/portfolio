@@ -29,19 +29,19 @@ role:
   es: Diseño editorial · Edición de imágenes · Logo · Tipografía · Preparación de impresión
 year: "2024"
 client: El Gato y La Caja
-cover: /projects/Free_Letter_Catalog_Mockup_02.png
+cover: /projects/el-gato-revista-portada.svg
 coverAlt:
   en: Stack of El Gato y La Caja magazine issues
   es: Pila de ejemplares de la revista El Gato y La Caja
 gallery:
-  - "/projects/primer pag.png"
-  - "/projects/INDICE.png"
-  - "/projects/OTRA EDICION.png"
-  - "/projects/OTRA EDICON2.png"
-  - "/projects/otra nota.png"
-  - "/projects/otra nota1.png"
-  - "/projects/otea nota.png"
-  - "/projects/entrev 2.png"
+  - "/projects/el-gato-revista-primera-pagina.svg"
+  - "/projects/el-gato-revista-indice.svg"
+  - "/projects/el-gato-revista-edicion-rosa.svg"
+  - "/projects/el-gato-revista-edicion-verde.svg"
+  - "/projects/el-gato-revista-nota-1.svg"
+  - "/projects/el-gato-revista-nota-2.svg"
+  - "/projects/el-gato-revista-nota-3.svg"
+  - "/projects/el-gato-revista-entrevista.svg"
 tags: [Editorial, Magazine, Typography, Print]
 tools: [InDesign, Photoshop, Illustrator]
 accent: "#2e3d6b"

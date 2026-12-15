@@ -8,7 +8,7 @@
     "hero": {
       "title": ["Del concepto", "al envase"],
       "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Estudio Malaquita por qué me gustaría sumarme a diseñar marcas y packaging.",
-      "images": ["/projects/tambo-los-murina-etiqueta-verde.webp", "/projects/nacao choco.png", "/projects/tambo-los-murina-bolsa-de-papel.webp"]
+      "images": ["/projects/tambo-los-murina-etiqueta-verde.webp", "/projects/nacao-chocolates-transparente.webp", "/projects/tambo-los-murina-bolsa-de-papel.webp"]
     },
     "seen": {
       "kicker": "Lo que vi en Malaquita",
@@ -46,7 +46,7 @@
           "label": "Nacao · 2024 · Proyecto final universitario",
           "title": "Una marca, muchas variedades",
           "body": "Diseñé el logo, las ilustraciones y el sistema de packaging de una línea de chocolates naturales. Cada tableta se distingue por su porcentaje de cacao sin perder la unidad de la marca.",
-          "image": "/projects/nacao choco.png",
+          "image": "/projects/nacao-chocolates-transparente.webp",
           "imageAlt": "Tabletas de chocolate Nacao"
         },
         {
@@ -54,7 +54,7 @@
           "label": "Nacao · Frascos",
           "title": "De la tableta al frasco",
           "body": "El mismo sistema escala a los frascos y mantiene legibles las variedades y los porcentajes en la góndola. Ver los dos formatos juntos es la mejor forma de entender cómo pienso una línea de productos.",
-          "image": "/projects/nacao tarros.png",
+          "image": "/projects/nacao-frascos-transparente.webp",
           "imageAlt": "Frascos de Nacao"
         }
       ]
@@ -107,14 +107,30 @@
       "intro": "Elegí trabajos que muestran cómo jerarquizo un mensaje y lo adapto a cada formato.",
       "steps": [
         {
+          "project": "fiad",
           "label": "FiAD · 2025 a hoy · Freelance",
           "title": "Un público profesional",
           "body": "En FiAD, el Foro de Innovación para el Aprendizaje y el Desarrollo, diseño las piezas para redes, sobre todo para Instagram y LinkedIn, y doy soporte al sitio web. Cada serie le habla a un público profesional definido sin perder la identidad de la organización.",
-          "card": { "big": "FiAD", "chips": ["Instagram", "LinkedIn", "Web", "Mailing"] }
+          "images": [
+            { "src": "/projects/fiad-1.svg", "alt": "Perfil de Instagram de FiAD" },
+            { "src": "/projects/fiad-2.svg", "alt": "Publicación de FiAD sobre metodología ROI" },
+            { "src": "/projects/fiad-3.svg", "alt": "Publicación de FiAD sobre el desarrollo de habilidades" },
+            { "src": "/projects/fiad-historia-instagram.webp", "alt": "Historia de Instagram de FiAD sobre inteligencia artificial" }
+          ]
+        },
+        {
+          "label": "FiAD · Brochure",
+          "title": "Una propuesta para sponsors",
+          "body": "El brochure presenta la propuesta de valor de FiAD, el alcance y el perfil de sus audiencias, y las oportunidades para las marcas que participan como sponsors.",
+          "imageLayout": "stack",
+          "images": [
+            { "src": "/projects/fiad-brochure-4-6.webp", "alt": "Doble página del brochure de FiAD con la propuesta de valor y el mapa de audiencias" },
+            { "src": "/projects/fiad-brochure-8-20.webp", "alt": "Doble página del brochure de FiAD con el perfil de las audiencias y los beneficios para sponsors" }
+          ]
         },
         {
           "project": "aagos-redes",
-          "label": "AAGOS · 2025 y 2026 · Freelance",
+          "label": "AAGOS · 2025 · Freelance",
           "title": "Una secuencia de placas",
           "body": "Para promocionar las jornadas de AAGOS diseñé un sistema de placas con speakers, agenda y fechas clave. Todas comparten la misma línea visual y cada una prioriza un dato distinto.",
           "image": "/projects/aagos ig.png",
@@ -127,6 +143,14 @@
           "body": "La jerarquía cambia según la pieza: en una manda el nombre del speaker y en otra, la fecha. Esa decisión hace que una cuenta se lea de un vistazo mientras alguien scrollea.",
           "image": "/projects/aagos2.png",
           "imageAlt": "Placas de AAGOS para redes"
+        },
+        {
+          "project": "aagos-2026",
+          "label": "AAGOS · 2026 · Rosario",
+          "title": "La jornada de Rosario en redes",
+          "body": "Para la edición 2026, diseñé piezas de difusión para la 3.ª Jornada Nacional de AAGOS en Rosario, centrada en expansión, tecnología y liderazgo en salud.",
+          "image": "/projects/aagos-2026-1.svg",
+          "imageAlt": "Piezas para redes de la Jornada Nacional de AAGOS 2026 en Rosario"
         },
         {
           "project": "feed-el-gato",
@@ -187,7 +211,7 @@
       "steps": [
         {
           "project": "aagos-credencial",
-          "label": "AAGOS · 2025 y 2026 · Freelance",
+          "label": "AAGOS · 2025 · Freelance",
           "title": "Un evento, muchos soportes",
           "body": "Para las jornadas de AAGOS diseñé credenciales, un banner de pie y piezas de prensa. El sistema institucional del evento pasa de la pantalla al espacio físico sin perder coherencia.",
           "image": "/projects/Aagos.png",
@@ -202,6 +226,16 @@
           "imageAlt": "Placas de AAGOS para redes"
         },
         {
+          "project": "aagos-2026",
+          "label": "AAGOS · 2026 · Rosario",
+          "title": "La identidad en el evento",
+          "body": "En la jornada de Rosario de 2026, llevé la identidad de la edición a la credencial y al material impreso.",
+          "images": [
+            {"src": "/projects/aagos-2026-credencial.webp", "alt": "Credencial de la jornada AAGOS 2026"},
+            {"src": "/projects/aagos-2026-pieza-impresa.webp", "alt": "Pieza impresa de la jornada AAGOS 2026"}
+          ]
+        },
+        {
           "project": "mi-vida-entre-dos-panes-infografia",
           "label": "Mi vida entre dos panes · 2026 · Proyecto universitario",
           "title": "Del dato a la imagen",
@@ -214,8 +248,11 @@
           "label": "Granma · 2026 · Diseño de periódico",
           "title": "Jerarquía en la página",
           "body": "Diseñé la portada y las páginas interiores de un periódico, con un mapa ilustrado y una versión web en formato scrollytelling. Ordenar noticias es, en el fondo, el mismo trabajo que ordenar un mensaje institucional.",
-          "image": "/projects/granma-mockup.webp",
-          "imageAlt": "Portada y página interior del periódico Granma"
+          "images": [
+            { "src": "/projects/granma-portada.webp", "alt": "Portada del periódico Granma" },
+            { "src": "/projects/granma-nepal.webp", "alt": "Página interior de Granma con la infografía de la avalancha en Nepal" },
+            { "src": "/projects/granma-paseo.webp", "alt": "Doble página de Granma con la comparación ilustrada entre salir a pasear en 1975 y en 2026" }
+          ]
         }
       ]
     },
@@ -274,11 +311,19 @@
         },
         {
           "project": "aagos-redes",
-          "label": "AAGOS · 2025 y 2026 · Salud",
+          "label": "AAGOS · 2025 · Salud",
           "title": "Difundir una jornada",
           "body": "Para AAGOS diseñé un sistema de placas para speakers, agenda y fechas clave, con un tono institucional y sereno. La misma línea se aplicó a dos ediciones del evento.",
           "image": "/projects/aagos3.png",
           "imageAlt": "Placas de AAGOS para redes"
+        },
+        {
+          "project": "aagos-2026",
+          "label": "AAGOS · 2026 · Rosario",
+          "title": "La jornada de Rosario en redes",
+          "body": "Para la edición 2026, diseñé piezas de difusión para la 3.ª Jornada Nacional de AAGOS en Rosario, centrada en expansión, tecnología y liderazgo en salud.",
+          "image": "/projects/aagos-2026-1.svg",
+          "imageAlt": "Piezas para redes de la Jornada Nacional de AAGOS 2026 en Rosario"
         },
         {
           "project": "yoga-redes",
@@ -320,7 +365,7 @@
     "hero": {
       "title": ["Primero", "la idea"],
       "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Irracional por qué me gustaría sumarme como diseñadora creativa junior.",
-      "images": ["/projects/poster promocional mockup.png", "/projects/invitacion avant premiere mockup.png", "/projects/Free_Letter_Catalog_Mockup_02.png"]
+      "images": ["/projects/la-sustancia-poster.svg", "/projects/la-sustancia-invitacion-frente.svg", "/projects/el-gato-revista-portada.svg"]
     },
     "seen": {
       "kicker": "Lo que vi en Irracional",
@@ -342,7 +387,7 @@
           "label": "La Sustancia · 2025 · Proyecto final universitario",
           "title": "La dualidad como concepto",
           "body": "Para la identidad visual de la película La Sustancia partí de la dualidad y construí un lenguaje visual reconocible: isologotipo, papelería, piezas promocionales y merchandising.",
-          "image": "/projects/poster promocional mockup.png",
+          "image": "/projects/la-sustancia-poster.svg",
           "imageAlt": "Afiche promocional de La Sustancia"
         },
         {
@@ -350,7 +395,7 @@
           "label": "La Sustancia · Afiches",
           "title": "Un motivo, cuatro colores",
           "body": "El motivo del afiche se mantiene en cuatro variantes cromáticas y sale a la calle en afiches de vía pública. La idea es la misma, pero cada versión tiene su propio carácter.",
-          "image": "/projects/afiches callejeros mockup.png",
+          "image": "/projects/la-sustancia-afiches.svg",
           "imageAlt": "Afiches de La Sustancia en la vía pública"
         },
         {
@@ -358,8 +403,10 @@
           "label": "La Sustancia · Invitación",
           "title": "La idea llega a la mano",
           "body": "El mismo motivo reaparece en la invitación a la avant premiere. Una idea fuerte funciona igual en un afiche en la calle que en una pieza que alguien guarda.",
-          "image": "/projects/invitacion avant premiere mockup.png",
-          "imageAlt": "Invitación a la avant premiere de La Sustancia"
+          "images": [
+            { "src": "/projects/la-sustancia-invitacion-frente.svg", "alt": "Frente de la invitación a la avant premiere de La Sustancia" },
+            { "src": "/projects/la-sustancia-invitacion-dorso.svg", "alt": "Dorso de la invitación a la avant premiere de La Sustancia" }
+          ]
         },
         {
           "project": "feed-el-gato",
@@ -401,7 +448,7 @@
     "hero": {
       "title": ["De la marca", "a la calle"],
       "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Onmarc por qué me gustaría sumarme como diseñadora de branding y campañas.",
-      "images": ["/projects/tambo-los-murina-gorra.webp", "/projects/afiches callejeros mockup.png", "/projects/tambo-los-murina-remera.webp"]
+      "images": ["/projects/tambo-los-murina-gorra.webp", "/projects/la-sustancia-afiches.svg", "/projects/tambo-los-murina-remera.webp"]
     },
     "seen": {
       "kicker": "Lo que vi en Onmarc",
@@ -435,17 +482,33 @@
           "imageAlt": "Gorra con el monograma de Estancia Los Murinas"
         },
         {
+          "project": "fiad",
           "label": "FiAD · 2025 a hoy · Freelance",
           "title": "Una identidad que ya existe",
           "body": "En FiAD trabajo con una identidad definida y la aplico a un conjunto de piezas para Instagram y LinkedIn. El desafío es que todas se vean de la misma familia sin repetirse.",
-          "card": { "big": "FiAD", "chips": ["Instagram", "LinkedIn", "Brochure", "Papelería"] }
+          "images": [
+            { "src": "/projects/fiad-1.svg", "alt": "Perfil de Instagram de FiAD" },
+            { "src": "/projects/fiad-2.svg", "alt": "Publicación de FiAD sobre metodología ROI" },
+            { "src": "/projects/fiad-3.svg", "alt": "Publicación de FiAD sobre el desarrollo de habilidades" },
+            { "src": "/projects/fiad-historia-instagram.webp", "alt": "Historia de Instagram de FiAD sobre inteligencia artificial" }
+          ]
+        },
+        {
+          "label": "FiAD · Brochure",
+          "title": "Una propuesta para sponsors",
+          "body": "El brochure presenta la propuesta de valor de FiAD, el alcance y el perfil de sus audiencias, y las oportunidades para las marcas que participan como sponsors.",
+          "imageLayout": "stack",
+          "images": [
+            { "src": "/projects/fiad-brochure-4-6.webp", "alt": "Doble página del brochure de FiAD con la propuesta de valor y el mapa de audiencias" },
+            { "src": "/projects/fiad-brochure-8-20.webp", "alt": "Doble página del brochure de FiAD con el perfil de las audiencias y los beneficios para sponsors" }
+          ]
         },
         {
           "project": "la-sustancia",
           "label": "La Sustancia · 2025 · Proyecto final",
           "title": "Pensar en la vía pública",
           "body": "En la identidad de La Sustancia diseñé afiches de vía pública en cuatro variantes de color. Es un ejercicio cercano al de una campaña: una idea que tiene que leerse rápido, en la calle.",
-          "image": "/projects/afiches callejeros mockup.png",
+          "image": "/projects/la-sustancia-afiches.svg",
           "imageAlt": "Afiches de La Sustancia en la vía pública"
         }
       ]
@@ -480,7 +543,7 @@
     "hero": {
       "title": ["Un evento", "tiene muchos", "soportes"],
       "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de Siete Hábitos por qué me gustaría sumarme como diseñadora gráfica de campañas y eventos.",
-      "images": ["/projects/banner.png", "/projects/credencial.png", "/projects/invitacion avant premiere mockup.png"]
+      "images": ["/projects/banner.png", "/projects/credencial.png", "/projects/la-sustancia-invitacion-frente.svg"]
     },
     "seen": {
       "kicker": "Lo que vi en Siete Hábitos",
@@ -499,7 +562,7 @@
       "steps": [
         {
           "project": "aagos-redes",
-          "label": "AAGOS · 2025 y 2026 · Freelance",
+          "label": "AAGOS · 2025 · Freelance",
           "title": "La convocatoria",
           "body": "Todo empieza en redes: un sistema de placas con speakers, agenda y fechas clave para convocar a un público profesional.",
           "image": "/projects/aagos ig.png",
@@ -522,12 +585,24 @@
           "imageAlt": "Banner de pie de AAGOS"
         },
         {
+          "project": "aagos-2026",
+          "label": "AAGOS · 2026 · Rosario",
+          "title": "La identidad en el evento",
+          "body": "En la jornada de Rosario de 2026, llevé la identidad de la edición a la credencial y al material impreso.",
+          "images": [
+            {"src": "/projects/aagos-2026-credencial.webp", "alt": "Credencial de la jornada AAGOS 2026"},
+            {"src": "/projects/aagos-2026-pieza-impresa.webp", "alt": "Pieza impresa de la jornada AAGOS 2026"}
+          ]
+        },
+        {
           "project": "la-sustancia",
           "label": "La Sustancia · 2025 · Proyecto final",
           "title": "Otra línea gráfica",
           "body": "Un registro diferente: el afiche y la invitación a la avant premiere de La Sustancia, una identidad pensada para un lanzamiento.",
-          "image": "/projects/invitacion avant premiere mockup.png",
-          "imageAlt": "Invitación a la avant premiere de La Sustancia"
+          "images": [
+            { "src": "/projects/la-sustancia-invitacion-frente.svg", "alt": "Frente de la invitación a la avant premiere de La Sustancia" },
+            { "src": "/projects/la-sustancia-invitacion-dorso.svg", "alt": "Dorso de la invitación a la avant premiere de La Sustancia" }
+          ]
         }
       ]
     },
@@ -561,7 +636,7 @@
     "hero": {
       "title": ["Sistemas", "que se", "recuerdan"],
       "lede": "Soy Luz Mulinaris, diseñadora gráfica de Córdoba. Armé esta página para contarle al equipo de HelloBrand por qué me gustaría sumarme como diseñadora gráfica de marca y campañas.",
-      "images": ["/projects/carpeta a4 mockup.png", "/projects/Aagos.png", "/projects/postal rosa mockup.png"]
+      "images": ["/projects/la-sustancia-carpeta-a4.svg", "/projects/Aagos.png", "/projects/postal rosa mockup.png"]
     },
     "seen": {
       "kicker": "Lo que vi en HelloBrand",
@@ -583,7 +658,7 @@
           "label": "La Sustancia · 2025 · Proyecto final universitario",
           "title": "Un concepto reconocible",
           "body": "La identidad visual para la película La Sustancia parte de la dualidad. El sistema incluye isologotipo, papelería, piezas promocionales, vía pública, merchandising y placas para Instagram.",
-          "image": "/projects/carpeta a4 mockup.png",
+          "image": "/projects/la-sustancia-carpeta-a4.svg",
           "imageAlt": "Carpeta A4 de La Sustancia"
         },
         {
@@ -596,18 +671,28 @@
         },
         {
           "project": "aagos-credencial",
-          "label": "AAGOS · 2025 y 2026 · Freelance",
+          "label": "AAGOS · 2025 · Freelance",
           "title": "Un evento real",
           "body": "Para las jornadas de AAGOS diseñé la comunicación de dos ediciones: placas para redes, brochure, credenciales y banner de pie. La identidad se sostiene de una edición a la otra.",
           "image": "/projects/Aagos.png",
           "imageAlt": "Banner de pie y credencial de AAGOS"
         },
         {
+          "project": "aagos-2026",
+          "label": "AAGOS · 2026 · Rosario",
+          "title": "La identidad en el evento",
+          "body": "En la jornada de Rosario de 2026, llevé la identidad de la edición a la credencial y al material impreso.",
+          "images": [
+            {"src": "/projects/aagos-2026-credencial.webp", "alt": "Credencial de la jornada AAGOS 2026"},
+            {"src": "/projects/aagos-2026-pieza-impresa.webp", "alt": "Pieza impresa de la jornada AAGOS 2026"}
+          ]
+        },
+        {
           "project": "estancia-logo",
           "label": "Estancia Los Murinas · 2025 · Freelance",
           "title": "Identidad para un cliente",
           "body": "Un encargo de identidad completo para un tambo: logo, etiqueta, tramas y aplicaciones en bolsas e indumentaria.",
-          "image": "/projects/tambo-los-murina-bolsa-de-papel.webp",
+          "image": "/projects/hellobrand-bolsa-de-papel.webp",
           "imageAlt": "Bolsa de papel de Estancia Los Murinas"
         }
       ]

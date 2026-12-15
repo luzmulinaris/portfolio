@@ -16,6 +16,8 @@ export interface ProposalStep {
   /** Public image path (e.g. /projects/x.png). Omit to show a typographic card. */
   image?: string;
   imageAlt?: string;
+  images?: { src: string; alt: string }[];
+  imageLayout?: 'stack';
   /** Typographic card used when there is no image. */
   card?: { big: string; chips: string[] };
 }

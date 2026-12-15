@@ -22,15 +22,18 @@ role:
   en: Editorial layout and information design
   es: Diagramación editorial y diseño de información
 year: "2026"
-cover: /projects/granma-mockup.webp
+cover: /projects/granma-portada.webp
 interactive:
   path: /projects/granma-scrollytelling/index.html
   label:
     en: "View scrollytelling: The Fall of Pablo Escobar (Spanish)"
     es: "Ver scrollytelling: La caída de Pablo Escobar"
 coverAlt:
-  en: Mockup of the Granma front page and an interior page with a map of the avalanche
-  es: Mockup de la portada de Granma y una página interior con un mapa de la avalancha
+  en: Mockup of the Granma front page
+  es: Mockup de la portada del periódico Granma
+gallery:
+  - /projects/granma-nepal.webp
+  - /projects/granma-paseo.webp
 tags: [Newspaper, Editorial layout, Infographic]
 accent: "#b00000"
 order: 2
