@@ -22,7 +22,7 @@ const t = useTranslations(lang);
           <ul class="mt-4 flex flex-wrap gap-2">
             {group.items.map((item) => (
               <li class="rounded-full border border-line px-3 py-1 text-sm text-ink-700">
-                {item}
+                {typeof item === 'string' ? item : item[lang]}
               </li>
             ))}
           </ul>

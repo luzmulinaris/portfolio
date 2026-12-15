@@ -68,7 +68,7 @@ export const about = {
 export const experience: ExperienceItem[] = [
   {
     org: 'FiAD — Foro de Innovación para el Aprendizaje y el Desarrollo',
-    role: { en: 'Graphic Designer', es: 'Diseñadora gráfica' },
+    role: { en: 'Social media and web design', es: 'Diseño para redes y web' },
     kind: { en: 'Freelance', es: 'Freelance' },
     period: { en: 'Apr 2025 — Present', es: 'Abr 2025 — Actualidad' },
     ongoing: true,
@@ -86,7 +86,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     org: 'AAGOS — Asociación Argentina de Gestión Operativa en Salud',
-    role: { en: 'Graphic Designer', es: 'Diseñadora gráfica' },
+    role: { en: 'Visual identity · 2026 conference', es: 'Identidad visual · Jornada 2026' },
     kind: { en: 'Freelance', es: 'Freelance' },
     period: { en: 'Mar 2026 — Present', es: 'Mar 2026 — Actualidad' },
     ongoing: true,
@@ -103,7 +103,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     org: 'AAGOS — Asociación Argentina de Gestión Operativa en Salud',
-    role: { en: 'Graphic Designer', es: 'Diseñadora gráfica' },
+    role: { en: 'Event communications · 2025 conference', es: 'Comunicación visual · Jornada 2025' },
     kind: { en: 'Freelance', es: 'Freelance' },
     period: { en: 'Jul 2025 — Nov 2025', es: 'Jul 2025 — Nov 2025' },
     summary: {
@@ -119,7 +119,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     org: 'Estancia Los Murinas',
-    role: { en: 'Graphic Designer', es: 'Diseñadora gráfica' },
+    role: { en: 'Logo and label design', es: 'Diseño de marca y etiqueta' },
     kind: { en: 'Freelance', es: 'Freelance' },
     period: { en: 'Mar 2025 — Jun 2025', es: 'Mar 2025 — Jun 2025' },
     summary: {
@@ -133,7 +133,7 @@ export const experience: ExperienceItem[] = [
   },
   {
     org: 'Independent',
-    role: { en: 'Freelance Graphic Designer', es: 'Diseñadora gráfica freelance' },
+    role: { en: 'Visual identity and digital design', es: 'Identidad visual y diseño digital' },
     kind: { en: 'Freelance', es: 'Freelance' },
     period: { en: 'Feb 2025 — Present', es: 'Feb 2025 — Actualidad' },
     ongoing: true,
@@ -168,8 +168,7 @@ export const education: EducationItem[] = [
   {
     title: { en: 'BA in Graphic Design', es: 'Licenciatura en Diseño Gráfico' },
     org: 'Universidad Blas Pascal',
-    period: { en: '2022 — Present', es: '2022 — Actualidad' },
-    ongoing: true,
+    period: { en: '2022 — 2026', es: '2022 — 2026' },
   },
   {
     title: {
