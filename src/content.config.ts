@@ -26,6 +26,7 @@ const projects = defineCollection({
     cover: z.string(),
     coverAlt: localized.optional(),
     gallery: z.array(z.string()).default([]),
+    video: z.object({ path: z.string(), title: localized }).optional(),
     interactive: z.object({ path: z.string(), label: localized }).optional(),
     tags: z.array(z.string()).default([]),
     tools: z.array(z.string()).default([]),

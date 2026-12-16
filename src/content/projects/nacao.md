@@ -13,13 +13,11 @@ description:
   en: >-
     Design of a packaging system for a range of chocolate products. The work
     included illustration and logo design for a natural-chocolate brand, with a
-    cohesive system that scales from bars to jars while keeping cacao percentages
-    and varieties easy to read on shelf.
+    system designed to adapt to different types of packaging.
   es: >-
     Diseño de un sistema para los diferentes packaging de chocolates. El trabajo
     incluyó el diseño de ilustraciones y logo para una marca de chocolates
-    naturales, con un sistema coherente que escala de las barras a los frascos
-    manteniendo legibles los porcentajes de cacao y las variedades en góndola.
+    naturales, con un sistema pensado para adaptarse a los distintos tipos de pieza.
 role:
   en: Packaging system · Illustration · Logo
   es: Sistema de packaging · Ilustración · Logo

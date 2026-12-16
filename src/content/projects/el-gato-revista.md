@@ -14,16 +14,13 @@ description:
     Design of an editorial system for printed prototypes of the El Gato y La
     Caja magazine. The work covered image creation and editing, logo design,
     typographic layout and the preparation of print-ready files, plus the
-    projection of digital pieces for social media and postcards. The result is a
-    flexible system that keeps a strong editorial voice across covers, spreads
-    and supporting material.
+    projection of digital pieces for social media and postcards.
   es: >-
     Diseño de un sistema editorial para los prototipos impresos de la revista El
     Gato y La Caja. El trabajo abarcó la creación y edición de imágenes, el
     diseño de logo, la puesta tipográfica y la preparación de archivos para
     impresión, además de la proyección de piezas digitales para redes sociales y
-    postales. El resultado es un sistema flexible que sostiene una voz editorial
-    fuerte en tapas, dobles páginas y piezas de apoyo.
+    postales.
 role:
   en: Editorial design · Image editing · Logo · Typography · Print prep
   es: Diseño editorial · Edición de imágenes · Logo · Tipografía · Preparación de impresión

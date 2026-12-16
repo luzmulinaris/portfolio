@@ -12,15 +12,11 @@ summary:
 description:
   en: >-
     Design of the illustrated book "El balde" by Horacio Quiroga. The project
-    included illustration, page layout and the hand-binding of the book. The
-    expressive red-and-black drawings translate the tension and rawness of the
-    story into image, pacing the reading across the spreads.
+    included illustration, page layout and the hand-binding of the book.
   es: >-
     Diseño del libro ilustrado "El balde" de Horacio Quiroga. El proyecto
     incluyó el diseño de ilustraciones, la puesta en página y el cosido del
-    libro. Las ilustraciones expresivas en rojo y negro traducen en imagen la
-    tensión y crudeza del relato, marcando el ritmo de lectura entre las dobles
-    páginas.
+    libro.
 role:
   en: Illustration · Page layout · Bookbinding
   es: Ilustraciones · Puesta en página · Cosido del libro

@@ -13,12 +13,11 @@ description:
   en: >-
     University project based on personal information data. The piece turns that
     content into a single infographic sheet using 10 graphic methods to compare,
-    organise and visualise the information with clarity and rhythm.
+    organise and visualise the information.
   es: >-
     Proyecto universitario basado en datos de información personal. La pieza
     convierte ese contenido en una sola lámina infográfica usando 10 métodos
-    gráficos para comparar, ordenar y visualizar la información con claridad y
-    ritmo.
+    gráficos para comparar, ordenar y visualizar la información.
 role:
   en: Information design
   es: Diseño de información

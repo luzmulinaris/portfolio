@@ -12,13 +12,10 @@ summary:
 description:
   en: >-
     Design of Instagram plates — informative pieces for the different courses and
-    workshops run by @yogaensintesis. A fresh green system pairs photography with
-    clear hierarchy so dates, teachers and topics read at a glance.
+    workshops run by @yogaensintesis.
   es: >-
     Diseño de placas para Instagram — piezas informativas de los distintos cursos
-    y talleres realizados por @yogaensintesis. Un sistema fresco en verde combina
-    fotografía con una jerarquía clara para que fechas, profesores y temas se lean
-    de un vistazo.
+    y talleres realizados por @yogaensintesis.
 role:
   en: Social media design
   es: Diseño de placas para redes

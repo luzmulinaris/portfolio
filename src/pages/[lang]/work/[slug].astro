@@ -88,7 +88,7 @@ const meta = [
           height="1067"
           fetchpriority="high"
           decoding="async"
-          class="w-full object-cover"
+          class:list={['w-full object-cover', isInfographicProject && 'origin-[45%_50%] scale-[1.65]']}
         />
       </div>
     </div>
@@ -146,6 +146,22 @@ const meta = [
         </p>
       </div>
     </div>
+
+    {d.video && (
+      <section class="container-edge mt-8 pb-8">
+        <h2 class="mb-4 font-display text-3xl uppercase text-ink">{d.video.title[lang]}</h2>
+        <video
+          class="w-full rounded-xl bg-ink"
+          aria-label={d.video.title[lang]}
+          controls
+          playsinline
+          preload="metadata"
+        >
+          <source src={withBase(d.video.path)} type="video/mp4" />
+          <a href={withBase(d.video.path)}>{d.video.title[lang]}</a>
+        </video>
+      </section>
+    )}
 
     <!-- Gallery -->
     {

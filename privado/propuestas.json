@@ -53,7 +53,7 @@
           "project": "nacao",
           "label": "Nacao · Frascos",
           "title": "De la tableta al frasco",
-          "body": "El mismo sistema escala a los frascos y mantiene legibles las variedades y los porcentajes en la góndola. Ver los dos formatos juntos es la mejor forma de entender cómo pienso una línea de productos.",
+          "body": "Diseñé el sistema de packaging para que se adapte a los distintos tipos de pieza, desde las tabletas hasta los frascos.",
           "image": "/projects/nacao-frascos-transparente.webp",
           "imageAlt": "Frascos de Nacao"
         }
@@ -129,7 +129,7 @@
           ]
         },
         {
-          "project": "aagos-redes",
+          "project": "aagos-2025",
           "label": "AAGOS · 2025 · Freelance",
           "title": "Una secuencia de placas",
           "body": "Para promocionar las jornadas de AAGOS diseñé un sistema de placas con speakers, agenda y fechas clave. Todas comparten la misma línea visual y cada una prioriza un dato distinto.",
@@ -137,7 +137,7 @@
           "imageAlt": "Publicación de AAGOS en Instagram"
         },
         {
-          "project": "aagos-redes",
+          "project": "aagos-2025",
           "label": "AAGOS · Sistema",
           "title": "El mensaje primero",
           "body": "La jerarquía cambia según la pieza: en una manda el nombre del speaker y en otra, la fecha. Esa decisión hace que una cuenta se lea de un vistazo mientras alguien scrollea.",
@@ -156,7 +156,7 @@
           "project": "feed-el-gato",
           "label": "El Gato y La Caja · 2024 · Proyecto final",
           "title": "Pensar en la grilla",
-          "body": "Para la revista El Gato y La Caja diseñé un feed que traduce la voz editorial a redes, con una grilla pensada para crecer número a número.",
+          "body": "Para la revista El Gato y La Caja diseñé un feed que traduce la voz editorial a redes, en 9 piezas estáticas.",
           "image": "/projects/feed gato_2.png",
           "imageAlt": "Feed de Instagram de El Gato y La Caja"
         }
@@ -175,7 +175,7 @@
     "next": {
       "title": "Sigan scrolleando",
       "body": "En el portfolio van a encontrar más trabajo para redes, como las placas de Yoga en Síntesis, y también proyectos editoriales y de identidad.",
-      "projects": ["aagos-redes", "yoga-redes", "feed-el-gato"]
+      "projects": ["aagos-2025", "yoga-redes", "feed-el-gato"]
     },
     "email": {
       "subject": "Diseñadora de contenidos digitales · Luz Mulinaris",
@@ -210,7 +210,7 @@
       "intro": "Elegí trabajos que muestran cómo un mismo mensaje cambia de jerarquía cuando cambia el formato.",
       "steps": [
         {
-          "project": "aagos-credencial",
+          "project": "aagos-2025",
           "label": "AAGOS · 2025 · Freelance",
           "title": "Un evento, muchos soportes",
           "body": "Para las jornadas de AAGOS diseñé credenciales, un banner de pie y piezas de prensa. El sistema institucional del evento pasa de la pantalla al espacio físico sin perder coherencia.",
@@ -218,7 +218,7 @@
           "imageAlt": "Banner de pie y credencial de AAGOS"
         },
         {
-          "project": "aagos-redes",
+          "project": "aagos-2025",
           "label": "AAGOS · Placas",
           "title": "La misma jornada, otro formato",
           "body": "En redes, la misma información se ordena distinto: una placa tiene segundos para comunicar quién habla, cuándo y dónde. Al compararla con las piezas impresas se ve cómo cambia la jerarquía.",
@@ -229,7 +229,7 @@
           "project": "aagos-2026",
           "label": "AAGOS · 2026 · Rosario",
           "title": "La identidad en el evento",
-          "body": "En la jornada de Rosario de 2026, llevé la identidad de la edición a la credencial y al material impreso.",
+          "body": "Para la jornada de Rosario de 2026, apliqué la identidad de la edición a la credencial y al material impreso. También diseñé el video del roll on de sponsors.",
           "images": [
             {"src": "/projects/aagos-2026-credencial.webp", "alt": "Credencial de la jornada AAGOS 2026"},
             {"src": "/projects/aagos-2026-pieza-impresa.webp", "alt": "Pieza impresa de la jornada AAGOS 2026"}
@@ -247,7 +247,7 @@
           "project": "granma",
           "label": "Granma · 2026 · Diseño de periódico",
           "title": "Jerarquía en la página",
-          "body": "Diseñé la portada y las páginas interiores de un periódico, con un mapa ilustrado y una versión web en formato scrollytelling. Ordenar noticias es, en el fondo, el mismo trabajo que ordenar un mensaje institucional.",
+          "body": "Diseñé la portada y las páginas interiores de Granma, incluido un mapa ilustrado. También desarrollé una cápsula web sobre una noticia en formato scrollytelling. Ordenar noticias es, en el fondo, el mismo trabajo que ordenar un mensaje institucional.",
           "images": [
             { "src": "/projects/granma-portada.webp", "alt": "Portada del periódico Granma" },
             { "src": "/projects/granma-nepal.webp", "alt": "Página interior de Granma con la infografía de la avalancha en Nepal" },
@@ -269,7 +269,7 @@
     "next": {
       "title": "Hay más para leer",
       "body": "En el portfolio están estos proyectos completos y otros trabajos editoriales, como la revista El Gato y La Caja.",
-      "projects": ["aagos-credencial", "mi-vida-entre-dos-panes-infografia", "granma"]
+      "projects": ["aagos-2025", "mi-vida-entre-dos-panes-infografia", "granma"]
     },
     "email": {
       "subject": "Diseñadora gráfica de comunicación institucional · Luz Mulinaris",
@@ -310,7 +310,7 @@
           "card": { "big": "FiAD", "chips": ["Instagram", "LinkedIn", "WordPress", "Mailing"] }
         },
         {
-          "project": "aagos-redes",
+          "project": "aagos-2025",
           "label": "AAGOS · 2025 · Salud",
           "title": "Difundir una jornada",
           "body": "Para AAGOS diseñé un sistema de placas para speakers, agenda y fechas clave, con un tono institucional y sereno. La misma línea se aplicó a dos ediciones del evento.",
@@ -329,7 +329,7 @@
           "project": "yoga-redes",
           "label": "Yoga en Síntesis · 2024 · Bienestar",
           "title": "Presentar un curso",
-          "body": "Para @yogaensintesis diseñé placas en las que fechas, profesores y temas se leen de un vistazo. Otro sector y otro tono, con el mismo cuidado por la jerarquía.",
+          "body": "Para @yogaensintesis diseñé placas de Instagram para difundir sus cursos y talleres.",
           "image": "/projects/yoga.png",
           "imageAlt": "Placas de Yoga en Síntesis para Instagram"
         }
@@ -348,7 +348,7 @@
     "next": {
       "title": "Sigan mirando",
       "body": "En el portfolio están estos proyectos completos y también trabajos de identidad visual y diseño editorial.",
-      "projects": ["aagos-redes", "yoga-redes", "aagos-credencial"]
+      "projects": ["aagos-2025", "yoga-redes"]
     },
     "email": {
       "subject": "Diseñadora digital para cuentas · Luz Mulinaris",
@@ -412,7 +412,7 @@
           "project": "feed-el-gato",
           "label": "El Gato y La Caja · 2024 · Proyecto final",
           "title": "De la revista a las redes",
-          "body": "Diseñé el sistema editorial de la revista El Gato y La Caja y lo llevé a un feed de Instagram que traduce su voz a una grilla.",
+          "body": "Diseñé el sistema editorial de la revista El Gato y La Caja y trasladé su voz y su sistema visual a 9 piezas estáticas para Instagram.",
           "image": "/projects/feed gato 2.png",
           "imageAlt": "Feed de Instagram de El Gato y La Caja"
         }
@@ -561,7 +561,7 @@
       "intro": "Elegí trabajos que muestran una línea gráfica aplicada a todos los soportes de un evento.",
       "steps": [
         {
-          "project": "aagos-redes",
+          "project": "aagos-2025",
           "label": "AAGOS · 2025 · Freelance",
           "title": "La convocatoria",
           "body": "Todo empieza en redes: un sistema de placas con speakers, agenda y fechas clave para convocar a un público profesional.",
@@ -569,7 +569,7 @@
           "imageAlt": "Publicación de AAGOS en Instagram"
         },
         {
-          "project": "aagos-credencial",
+          "project": "aagos-2025",
           "label": "AAGOS · Credenciales",
           "title": "El día del evento",
           "body": "Las credenciales colgantes llevan el mismo sistema al lugar. Tienen que leerse a distancia y quedar bien impresas.",
@@ -577,7 +577,7 @@
           "imageAlt": "Credencial de AAGOS"
         },
         {
-          "project": "aagos-credencial",
+          "project": "aagos-2025",
           "label": "AAGOS · Banner de pie",
           "title": "Gran formato",
           "body": "El banner de pie extiende la identidad del evento al espacio físico. Del posteo al gran formato, la línea gráfica es la misma.",
@@ -588,7 +588,7 @@
           "project": "aagos-2026",
           "label": "AAGOS · 2026 · Rosario",
           "title": "La identidad en el evento",
-          "body": "En la jornada de Rosario de 2026, llevé la identidad de la edición a la credencial y al material impreso.",
+          "body": "Para la jornada de Rosario de 2026, apliqué la identidad de la edición a la credencial y al material impreso. También diseñé el video del roll on de sponsors.",
           "images": [
             {"src": "/projects/aagos-2026-credencial.webp", "alt": "Credencial de la jornada AAGOS 2026"},
             {"src": "/projects/aagos-2026-pieza-impresa.webp", "alt": "Pieza impresa de la jornada AAGOS 2026"}
@@ -619,7 +619,7 @@
     "next": {
       "title": "Hay más para ver",
       "body": "En el portfolio están estos proyectos completos, con todas las piezas de cada evento.",
-      "projects": ["aagos-credencial", "aagos-redes", "la-sustancia"]
+      "projects": ["aagos-2025", "la-sustancia"]
     },
     "email": {
       "subject": "Diseñadora gráfica de campañas y eventos · Luz Mulinaris",
@@ -670,7 +670,7 @@
           "imageAlt": "Postal rosa de La Sustancia"
         },
         {
-          "project": "aagos-credencial",
+          "project": "aagos-2025",
           "label": "AAGOS · 2025 · Freelance",
           "title": "Un evento real",
           "body": "Para las jornadas de AAGOS diseñé la comunicación de dos ediciones: placas para redes, brochure, credenciales y banner de pie. La identidad se sostiene de una edición a la otra.",
@@ -681,7 +681,7 @@
           "project": "aagos-2026",
           "label": "AAGOS · 2026 · Rosario",
           "title": "La identidad en el evento",
-          "body": "En la jornada de Rosario de 2026, llevé la identidad de la edición a la credencial y al material impreso.",
+          "body": "Para la jornada de Rosario de 2026, apliqué la identidad de la edición a la credencial y al material impreso. También diseñé el video del roll on de sponsors.",
           "images": [
             {"src": "/projects/aagos-2026-credencial.webp", "alt": "Credencial de la jornada AAGOS 2026"},
             {"src": "/projects/aagos-2026-pieza-impresa.webp", "alt": "Pieza impresa de la jornada AAGOS 2026"}
@@ -710,7 +710,7 @@
     "next": {
       "title": "Sigan mirando",
       "body": "En el portfolio están estos proyectos completos y otras identidades, como la de la red de Museos de Córdoba.",
-      "projects": ["la-sustancia", "aagos-credencial", "estancia-logo"]
+      "projects": ["la-sustancia", "aagos-2025", "estancia-logo"]
     },
     "email": {
       "subject": "Diseñadora gráfica de marca y campañas · Luz Mulinaris",

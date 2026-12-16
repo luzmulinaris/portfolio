@@ -7,8 +7,8 @@ type:
   en: Newspaper design
   es: Diseño de periódico
 summary:
-  en: Front-page and interior layout for the Granma newspaper, plus the web design for an interactive scrollytelling piece.
-  es: Diseño de portada y páginas interiores para el periódico Granma y de una versión web en formato scrollytelling.
+  en: Front-page and interior layout for the Granma newspaper. The project also included a special online news feature in scrollytelling format.
+  es: Diseño de portada y páginas interiores para el periódico Granma. Además, se desarrolló una cápsula especial de una noticia web en formato scrollytelling.
 description:
   en: >-
     The layout uses typographic hierarchy, columns and photography to organize
@@ -36,5 +36,6 @@ gallery:
   - /projects/granma-paseo.webp
 tags: [Newspaper, Editorial layout, Infographic]
 accent: "#b00000"
+featured: true
 order: 2
 ---

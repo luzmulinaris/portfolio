@@ -12,13 +12,11 @@ summary:
 description:
   en: >-
     Design of Spanish and English playing cards. The graphic resources were
-    inspired by the work of designer Lester Beall — bold arrows, primary colours
-    and confident geometry. The project includes 48 Spanish cards and 52 English
+    inspired by the work of designer Lester Beall. The project includes 48 Spanish cards and 52 English
     cards, a usage manual and a container box.
   es: >-
     Diseño de cartas españolas e inglesas. Los recursos gráficos estuvieron
-    inspirados en el trabajo del diseñador Lester Beall — flechas contundentes,
-    colores primarios y geometría segura. El proyecto incluye 48 cartas españolas
+    inspirados en el trabajo del diseñador Lester Beall. El proyecto incluye 48 cartas españolas
     y 52 cartas inglesas, un manual de uso y una caja contenedora.
 role:
   en: Card design · Usage manual · Packaging

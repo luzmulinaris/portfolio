@@ -12,6 +12,12 @@ const BASE = '/';
 export default defineConfig({
   site: SITE,
   base: BASE,
+  redirects: {
+    '/es/work/aagos-redes/': '/es/work/aagos-2025/',
+    '/es/work/aagos-credencial/': '/es/work/aagos-2025/',
+    '/en/work/aagos-redes/': '/en/work/aagos-2025/',
+    '/en/work/aagos-credencial/': '/en/work/aagos-2025/',
+  },
   trailingSlash: 'always',
   prefetch: { prefetchAll: true, defaultStrategy: 'viewport' },
 

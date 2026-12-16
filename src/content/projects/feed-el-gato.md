@@ -13,13 +13,11 @@ description:
   en: >-
     Design of plates for an Instagram feed. A set of social pieces that
     complements the editorial project of the El Gato y La Caja magazine,
-    translating its voice and visual system into a scrollable grid built to grow
-    issue after issue.
+    translating its voice and visual system into nine static pieces.
   es: >-
     Diseño de placas para un feed de Instagram. Un conjunto de piezas para redes
     complementarias al proyecto editorial de la revista El Gato y La Caja, que
-    traducen su voz y sistema visual a una grilla pensada para crecer número a
-    número.
+    traducen su voz y sistema visual a 9 piezas estáticas.
 role:
   en: Social media design
   es: Diseño de placas para redes
